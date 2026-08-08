@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CGPTProgressReviewer.API/CGPTProgressReviewer.API.csproj" />
+    <Project Path="src/CGPTProgressReviewer.Application/CGPTProgressReviewer.Application.csproj" />
+    <Project Path="src/CGPTProgressReviewer.Domain/CGPTProgressReviewer.Domain.csproj" />
+    <Project Path="src/CGPTProgressReviewer.Infrastructure/CGPTProgressReviewer.Infrastructure.csproj" />
+  </Folder>
+</Solution>
